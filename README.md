@@ -13,7 +13,7 @@ Naming scheme: [GAME NAME] - [GITHUB AUTHOR]
 If I was wrong on something, feel free to make an issue/pull request!
 
 -----
-**TOTAL SO FAR: 266 (225 human-made/41 ai-made, across ~26 platforms**<br>
+**TOTAL SO FAR: 267 (225 human-made/42 ai-made, across ~26 platforms**<br>
 <br>
 **INSPIRED BY [SamidyFR's "Game Decompilations" repository](https://github.com/SamidyFR/Game-Decompilations)! SHOUTOUT TO THEM**
 <br>
@@ -166,6 +166,7 @@ If I was wrong on something, feel free to make an issue/pull request!
 * [Neon Genesis Evangelion - thebardockgames](https://github.com/thebardockgames/EVA-Decomp)
 * [Resident Evil II - alemigav](https://github.com/alemigav/re2-64-decomp)
 * [Resident Evil II - delibrete](https://github.com/delibrete/Resident-Evil-II-Decompilation-N64)
+* [Resident Evil II - PandaPandel](https://github.com/PandaPandel/Resident-Evil-2-N64-Decomp)
 * [San Francisco Rush 2049 - cabi24](https://github.com/cabi24/SFRush2049-n64-decomp)
 * [San Francisco Rush 2049 - RemakerGamee](https://github.com/RemakerGamee/SFRush2049-decomp)
 * [Snowboard Kids 2 - cdlewis](https://github.com/cdlewis/snowboardkids2-decomp)
